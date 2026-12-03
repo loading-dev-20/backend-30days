@@ -45,9 +45,35 @@
 
 // Chapter 7: Math expressions: Eliminating ambiguity
 
+// var totalCost = 1 + 3 * 4;
+// console.log(totalCost);
+// var resultOfComputation = (2 * 4) * 4 + 2;
+// resultOfComputation = ((2 * 4) * 4) + 2;
+// resultOfComputation = (2 * 4) * (4 + 2);
+// console.log(resultOfComputation);
 
+// Chapter 8: Concatenating text strings
 
+// var userName = "LoadingDev123"
+// var message = "Thank, ";
+// var banger = "!";
+// var customMess = message + userName + banger;
+// alert("2 plus 2 equals " + 2 + 2);
 
+// Chapter 9: Prompts
 
+// const question = "Your species?";
+// const defaultAnswer = "Human";
+// const spec = prompt(question, defaultAnswer);
+
+// var numberOfCat = prompt("How many cats");
+// var tooManyCats = numberOfCat + 1;
+
+// Chapter 10: if statments
+
+// const x = prompt("When someone do good to you what you say?");
+// if (x === "thank you") {
+//     alert("Correct!");
+// }
 
 
