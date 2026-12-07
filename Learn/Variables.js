@@ -32,6 +32,16 @@ const health = 100
 // Logical Operator
 const z = true
 const y = true
-console.log(z || y)
+// console.log(z && y)
 
 
+const err = false
+// if (!err) {
+//     console.log("Doing main task when no error")
+// } else {
+//     console.log("Fix in Background")
+// }
+// output : Doing main task when no error
+if (typeof (num) == "number") {
+    console.log("Num is number")
+}
