@@ -16,9 +16,19 @@ let motor = ["Click", "wave", "icon", "Dream", "ADV"]
 let index_to_delete = 2
 const new_motor = motor.slice(0, index_to_delete)
 const new_motor2 = motor.slice(index_to_delete + 1)
-console.log(new_motor)
-console.log(new_motor2)
+// console.log(new_motor)
+// console.log(new_motor2)
 // concat
 motor = new_motor.concat(new_motor2)
-console.log(motor)
+// console.log(motor)
+
+let salary = [100, 150, 210, 220, 250, 300, 400, 500, 600, 700]
+
+// for (initialization, condition, increment)
+let sum = 0
+for (let i = 0; i < salary.length; i++) {
+    sum = sum + salary[i]
+    // console.log(i, "Hello")
+}
+console.log("Total Salary =", sum, "$")
 
