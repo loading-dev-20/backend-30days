@@ -3,6 +3,10 @@
 // Properties of object
 
 // Object
+exports.educations[
+    { school: "Chhbar ampov", year: 2020 },
+    { school: "PPIU", year: 2025 }
+]
 const person = {
     age: 22,
     first_name: "Loading",
@@ -34,6 +38,9 @@ const person = {
         return all_schools
     }
 }
+// Declare empty object
+// How to add education background in educations
+person.educations[0].year = 2024
 person.educations.push({ school: "Cambodia", year: 2026 }) // push new array into object
 
 // 2 ways to access properties
@@ -45,8 +52,9 @@ person.educations.push({ school: "Cambodia", year: 2026 }) // push new array int
 
 // Call function to show to show output
 // console.log(person.fullname())
-console.log(person.edu_background())
+// console.log(person.edu_background())
 
 // Show the output
 // console.log(person.educations)
-
+exports.person = person
+// module.exports = { person, educations }
