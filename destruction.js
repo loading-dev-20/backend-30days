@@ -32,3 +32,20 @@ const person = {
         return all_schools
     }
 }
+
+// const { age, first_name, educations: [obj, obj2], } = person
+// console.log(obj, obj2)
+// const { educations, ...newPerson } = person
+
+// // Real work flow
+// // const ppiu = educations.find((ele) => {
+// //     return ele.school == "PPIU"
+// // })
+// // console.log(ppiu)
+// console.log(newPerson)
+
+// Destruction in array
+let salary = [100, 150, 210, 220, 250, 300, 400, 500, 600, 700]
+
+const [firstSalary, ...theRest] = salary
+console.log(salary)
